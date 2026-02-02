@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .pTagClass{
+            color: red !important;
+            color: rgb(239, 177, 177);
+            color: #001128 !important;
+            border: 2px solid red;
+            border: 10px solid green;
+            /* font-size: 22px; */
+            background-color: rgb(202, 202, 202);
+            margin: 10px 15px 20px 25px;
+            padding: 25px 20px 15px 10px;
+            height: 200px;
+            width: 150px;
+            width: 50%;
+            font-family:cursive;
+            text-align: center;
+            outline: 10px solid brown;
+            border-radius: 999px;
+            /* min-height, max-height: ; */
+        }
+        .pTagClass:hover{
+            background-color: aliceblue;
+        }
+        /* 
+        For margin padding and border, always remember this example:
+        Book-> Book has content in a page, that content is same as our content.
+        Padding -> Book ko wori pari bhako white space.
+        Margin -> Distance between two books.
+        
+        So margin can overlap. Largest margin is taken and the rest are merged into it.
+
+        Padding can never overlap.
+        
+        */
+        #pTagClass{
+            font-size: 22px;
+            color: thistle;
+            background-color: wheat;
+        }
+        p{
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        div a{
+            /* display: inline-block; */
+            margin: 20px;
+            padding: 10px;
+            background-color: rgb(183, 183, 255);
+            color: black;
+            text-decoration: none;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+        div a:hover{
+            background-color: blue;
+            color: white;
+            transform: scale(1.2);
+        }
+        .flex{
+            display: flex;
+            flex-direction: column;
+            /* justify-content: space-between; */
+            align-items: flex-start;
+            /* flex-wrap: wrap; */
+        }
+    </style>
+</head>
+<body>
+    <h1>About us </h1>
+    <p style="color:red; background-color:cyan" >some text</p>
+    <p class="pTagClass">
+        Some other text but using className
+    </p>
+    <p id="pTagClass">
+        Some other text but using className
+    </p>
+
+    <div class="flex">
+        <a href="#">Submit</a>
+        <a href="#">Submit</a>
+        <a href="#">Submit</a>
+        <a href="#">Submit</a>
+    </div>
+
+    <!-- 
+    display - it controls how an element is rendered on the page.
+        does it take full width? does it go to new line?
+        can it have width/height? does it take padding or margin?
+    
+    display: block -> eg. div, p, h1-h6, header, footer, main
+        - it starts on  a new line.
+        - takes 100% width by default
+        - you can set height, width, margin, padding
+
+    display: inline -> eg. a, em, strong, span
+        - Does not start in new line
+        - Takes only content width
+        - Cannot set height, width
+        - Top and bottom margin are ignored
+        - Padding works but doesn't fully support
+
+    display: inline-block
+        - stays inline, pros of inline lincha and cons replace garcha by block
+        - Does not start in new line
+        - Takes only content width
+        - you can set height, width, margin, padding
+    
+    
+    display: none -> kei pani dekhaudaina, sabai padding margin remove gardincha
+
+    display: flex -> it gives us flexibility/ flexible box layout
+        - It handles only 1D at a time
+        - Turns an element into flex container
+        - It's children becomes flex item
+        default behaviour"
+            flex-direction: row;
+            justify-content: flex-start; // this is used for row.
+            align-items: stretch; //this is used for column
+
+            Output: item | item | item
+
+            flex-direction: row | column;
+            justify-content: flex-start | center | space-between | space-around;
+            align-items: stretch | center | flex-start | flex-end;
+
+            flex-wrap -> should row overflow or not. wrap | nowrap
+            default : flex-wrap: nowrap;
+            it tells a flex container whether items should stay on 
+            one line(nowrap) or flow onto multiple lines(wrap) when they run
+            out of space. 
+
+
+            position: static (it is by default)
+
+            static- Default
+                - Element stays in flow.
+                - Cannot be moved by top/left/right.
+            
+            relative- Element stays in flow but can be shifted(by top/left).
+                - It moves relative to it's original position.
+                - The space occupied stays there.
+
+            absolute - Element is removed from it's normal flow.
+                - It looks for it's nearest positioned ancestor (non-static ancestor)
+                - If none found, the viewport becomes the reference.
+                - The ancestor becomes the reference.
+
+            fixed - Like absolute but, the cooordinate is always the viewport.
+                - It doesnt care about parents.
+                - It doesn't move when scrolling.
+                - It is premanently pinned to the screen.
+
+            sticky - It has a dynamic coordinate system.
+                - It acts like relative in normal flow, but when scrolling, 
+                    it reaches threshold and switches to fixed.
+                - It is limited by it's parent's box, meaning it cannot escape
+                    it's container.
+            
+            We have top, left,  right that accepts value.
+                top:0px/10%.
+                left: 200px;
+                left: -200px;
+
+            z-index - When two or more items are stacked on each other,  we can
+                use z-index to determine who comes first and who goes to last.
+                eg. z-index:10px/-10px.
+
+    
+    -->
+
+</body>
+</html>

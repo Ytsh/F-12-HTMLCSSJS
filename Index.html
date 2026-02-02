@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <a href="#divId">Scroll to div tag</a>
+   <a href="about.html">About Page</a>
+    <h1>Welcome to Frist HTML Class</h1>
+    <p>This is first html class and we will be learning html css and js</p>
+
+    <!-- <h1>  to <h6>  Heading - h1 is biggest and h6 is smallest -->
+
+        <h1>H1 header</h1>
+        <h2>H2 Header</h2>
+        <h3>H3 Header</h3>
+        <h4>H4 header</h4>
+        <h5>H5 header</h5>
+        <h6>H6 header</h6>
+
+        <!-- <p></p> - Paragraph. It creates a paragraph -->
+
+        <!-- Semantic -> tag ko naam padhera meaning bujhna sakine -->
+         <!-- Non semantic -> tag ko naam padhera nabujhine -->
+
+        <!-- <strong></strong> - it bolds words -->
+         <strong>Bold text</strong> <!-- Non semantic -->  
+
+         <em>Italic Text</em>
+         <br> <!-- it breaks line -->
+         <hr> <!-- It gives me horizontal line -->
+
+         <b>Bold text</b> <!-- Semantic -->  
+         <i>Italic text</i>
+         <u>underline text</u>
+         <mark>Highlighted text</mark>
+         <small>Smaller text</small>
+         <code>Code formatted text</code>
+         <pre>Preformatted text
+            I just entered enter. This is       being printed       with    
+            tab. See         the    diff.
+            Thank you       !
+         </pre>
+
+         <!-- There are two type of list. Ordered list and unordered list -->
+
+         <ol>
+            <li>Ordered list 1</li>
+            <li>Ordered list 2</li>
+         </ol>
+         <ul>
+            <li>Unordered list 1</li>
+            <li>Unordered list 2</li>
+         </ul>
+         <label for="fname">First Name: </label>
+         <input type="text" name="firstName" id="fname" placeholder="Enter your first name">
+         <br>
+         Date time*:
+         <input type="datetime-local" name="datetime" id="datetime" required>
+         <br>
+         Email:
+         <input type="email" name="email" id="email" disabled>
+         <br>
+         Password:
+         <input type="password" name="password" id="password">
+         <br>
+         File:
+         <input type="file" name="file" id="file">
+
+         <br>
+
+         <label for="fruits">Choose fruit:</label>
+         <input type="checkbox" name="fruits" id="mango" value="mango">
+         <label for="fruits">Mango</label>
+         <input type="checkbox" name="fruits" id="apple" value="apple">
+         <label for="fruits">Apple</label>
+         <input type="checkbox" name="fruits" id="banana" value="banana">
+         <label for="fruits">Banana</label>
+
+         <br>
+
+         <label for="gender">Choose Gender: </label>
+         <input type="radio" name="gender" id="male" value="male"> Male
+         <input type="radio" name="gender" id="female" value="female">Female
+
+         <br>
+         <label for="country">Choose your country:</label>
+         <select name="country" id="country">
+            <option value="nepal">Nepal</option>
+            <option value="india">India</option>
+            <option value="china" selected>China</option>
+            <option value="usa"  >USA</option>
+         </select>
+
+         <select name="cars" id="cars">
+            <optgroup label="Electric">
+               <option value="tesla">Tesla</option>
+               <option value="byd">BYD</option>
+            </optgroup>
+            <optgroup label="Petrol">
+               <option value="toyota">Toyota</option>
+               <option value="suzuki">Suzuki</option>
+            </optgroup>
+         </select>
+
+         <a href="https://www.google.com"> Visit google </a>
+         <br>
+         <img src="https://pixelstalk.net/wp-content/uploads/2016/08/Sunset-Beaches-Backgrounds.jpg" 
+         alt="Description of the image. Sunset" width="200" height="200">
+         <br>
+         
+         <div id="divId">
+            A div tag
+         </div>
+
+         <br>
+         <img src="sunset.jpg" alt="sunset" height="300" width="300">
+
+         <!-- 
+            class -> I can provide class to an element/tag by
+            adding class as an attribute to any element. class="class_name"
+            We use '.' to get a class. mainly css,
+
+            similarly for id-> id="id_name"
+            we use '#' to get an id, mainly css
+            <div> 
+               lekhdai janchu   
+            </div>
+            div -> non-semantic tag
+            header, footer, nav, aside, article, section, main -> Semantic tags
+            Above 8 tags have no difference. They act the same way.
+            Semantic tag -> It is used to optimize SEO. maile google garda,
+            webpage search huncha, using semantic tag, google can find webpage that uses 
+            sematic tag much faster.
+            common css property -> display: 'block';
+         -->
+
+         <!-- CSS -> Cascading Style Sheet 
+         syntax => selector -> property ->value
+         Type (3types) -> inline Css, internal css, external css 
+         inline css eg.
+            <p style="color:red; background-color:"cyan" " >some text</p>
+         internal -> I write it inside head and is written inside style tag
+         external -> I write it in a seperate .css file and import it to html.
+         
+         
+         
+         
+         -->
+
+
+
+
+
+
+
+
+</body>
+</html>
